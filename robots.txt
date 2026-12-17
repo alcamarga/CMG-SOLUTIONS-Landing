@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alcamarga.github.io/CMG-SOLUTIONS-Landing/sitemap.xml
