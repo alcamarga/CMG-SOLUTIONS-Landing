@@ -102,22 +102,6 @@
 
     <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
 
-    <!-- Navegación principal -->
-    <nav class="site-nav" aria-label="Navegación principal">
-        <div class="nav-inner">
-            <a class="nav-brand" href="#inicio">CMG Solutions</a>
-            <ul class="nav-links">
-                <li><a href="#soluciones">Soluciones</a></li>
-                <li><a href="#servicios">Servicios</a></li>
-                <li><a href="#factoria">Factoría</a></li>
-                <li><a href="#productos">Portafolio</a></li>
-                <li><a href="#proceso">Proceso</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-            <a class="showcase-btn showcase-btn-primary nav-cta" href="#contacto">Solicitar diagnóstico</a>
-        </div>
-    </nav>
-
     <main id="contenido">
 
     <!-- Hero Section -->
@@ -419,15 +403,12 @@
         <h2>Portafolio de soluciones</h2>
         <p class="section-lead">Sistemas que desarrollamos y mantenemos. Cada ficha incluye solo información verificable.</p>
         <div class="product-grid">
-            <a class="product-link" href="https://foodmaster-web.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir la demo pública de FoodMaster en una pestaña nueva">
-                <article class="card">
-                    <span class="product-tag">SaaS · Demo pública</span>
-                    <h3>FoodMaster</h3>
-                    <p><strong>Qué es:</strong> SaaS de gestión gastronómica industrializada.</p>
-                    <p class="product-meta"><strong>Estado:</strong> demo pública disponible.</p>
-                    <span class="product-link-text">Ver demo de FoodMaster ↗</span>
-                </article>
-            </a>
+            <article class="card">
+                <span class="product-tag">SaaS · Demo pública</span>
+                <h3><a class="product-name-link" href="https://foodmaster-web.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir la demo pública de FoodMaster en una pestaña nueva">FoodMaster ↗</a></h3>
+                <p><strong>Qué es:</strong> SaaS de gestión gastronómica industrializada.</p>
+                <p class="product-meta"><strong>Estado:</strong> demo pública disponible.</p>
+            </article>
 
             <article class="card">
                 <span class="product-tag">Plataforma de datos</span>
@@ -520,6 +501,15 @@
     <!-- Footer Section -->
     <footer>
         <p>&copy; 2026 CMG Solutions. Todos los derechos reservados.</p>
+        <nav class="footer-nav" aria-label="Enlaces a secciones">
+            <a href="#inicio">Inicio</a>
+            <a href="#soluciones">Soluciones</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#factoria">Factoría</a>
+            <a href="#productos">Portafolio</a>
+            <a href="#proceso">Proceso</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
     </footer>
 
     <!-- Scripts JavaScript -->

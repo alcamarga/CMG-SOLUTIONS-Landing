@@ -395,61 +395,6 @@ summary:focus-visible {
     left: 0;
 }
 
-/* Navegación principal */
-.site-nav {
-    position: sticky;
-    top: 0;
-    z-index: 900;
-    background: rgba(2, 6, 23, 0.82);
-    -webkit-backdrop-filter: blur(10px);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid rgba(34, 211, 238, 0.18);
-}
-
-.nav-inner {
-    box-sizing: border-box;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px 18px;
-    max-width: 940px;
-    margin: 0 auto;
-    padding: 12px 20px;
-}
-
-.nav-brand {
-    color: var(--accent-cyan);
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-decoration: none;
-}
-
-.nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px 16px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.nav-links a {
-    color: rgba(248, 250, 252, 0.85);
-    font-size: 0.88rem;
-    text-decoration: none;
-    transition: color 0.2s ease;
-}
-
-.nav-links a:hover {
-    color: var(--accent-cyan);
-}
-
-.nav-cta {
-    padding: 9px 16px;
-    font-size: 0.82rem;
-}
-
 /* Hero con título comercial */
 .hero .showcase-eyebrow { margin-bottom: 18px; }
 
@@ -603,34 +548,31 @@ summary:focus-visible {
     font-size: 0.9rem;
 }
 
-.product-link-text {
-    margin-top: auto;
-    padding-top: 6px;
+.product-name-link {
     color: var(--accent-cyan);
-    font-weight: 700;
-    font-size: 0.92rem;
-}
-
-.product-link {
-    display: block;
-    color: inherit;
+    font-weight: inherit;
     text-decoration: none;
+    transition: color 0.2s ease;
 }
 
-.product-link .card {
-    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+.product-name-link:hover,
+.product-name-link:focus-visible {
+    color: var(--text-main);
+    text-decoration: underline;
 }
 
-.product-link:hover .card,
-.product-link:focus-visible .card {
-    transform: translateY(-4px);
-    border-color: rgba(34, 211, 238, 0.55);
-    box-shadow: 0 18px 40px -20px rgba(34, 211, 238, 0.45);
+/* Pasos del proceso: filas centradas para que el paso 07 no quede solo */
+.process-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
 }
 
-.product-link:hover .product-link-text { text-decoration: underline; }
+.process-grid .step-card {
+    flex: 1 1 220px;
+    max-width: 280px;
+}
 
-/* Pasos del proceso (número en el icono existente) */
 .step-card .card-icon {
     color: var(--accent-cyan);
     font-size: 0.95rem;
@@ -675,6 +617,24 @@ footer {
 
 footer p { margin: 0; }
 
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 18px;
+    margin-top: 12px;
+}
+
+.footer-nav a {
+    color: rgba(248, 250, 252, 0.78);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-nav a:hover,
+.footer-nav a:focus-visible { color: var(--accent-cyan); }
+
 /* Responsive */
 @media (max-width: 768px) {
     body { background-attachment: scroll; }
@@ -682,9 +642,8 @@ footer p { margin: 0; }
 
 @media (max-width: 640px) {
     h2 { font-size: 1.45rem; }
-    .nav-inner { padding: 10px 16px; }
-    .nav-cta { display: none; }
     .specialties-grid { grid-template-columns: 1fr; }
+    .process-grid .step-card { max-width: none; }
     .hero-actions { width: 100%; }
     .hero-actions .showcase-btn { width: 100%; }
     .service-card .showcase-btn { align-self: stretch; }
@@ -700,5 +659,5 @@ footer p { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .whatsapp-btn,
-    .product-link .card { transition: none; }
+    .product-name-link { transition: none; }
 }
